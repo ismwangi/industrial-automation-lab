@@ -34,11 +34,11 @@ A simulated tank-level control system demonstrating the engineering workflow fro
 
 ### Verification and current status
 
-**Verified locally:** The Python test suite completed successfully with **9 tests passing** on Python 3.11.2. The simulation script also ran successfully and produced the expected fill/drain cycles.
+**Verified locally:** The Python test suite completed successfully with **10 tests passing** on Python 3.11.2. The simulation script also ran successfully and produced the expected fill/drain cycles.
 
 The Streamlit dashboard was launched and exercised locally. The project developer verified automatic tank operation, alarm behaviour, setpoint adjustments, protections, process trend graph, and operator commands.
 
-The dashboard source is included in [dashboard/app.py](dashboard/app.py), with run instructions in [dashboard/README.md](dashboard/README.md). Screenshots and a demonstration video will be added to [evidence/tank-level-control](evidence/tank-level-control) after final selection and review.
+The dashboard source is included in [dashboard/app.py](dashboard/app.py), with run instructions in [dashboard/README.md](dashboard/README.md). Screenshots of the running dashboard, with captions, are in [evidence/tank-level-control/screenshots](evidence/tank-level-control/screenshots). A demonstration video will be added to [evidence/tank-level-control/demonstration-video](evidence/tank-level-control/demonstration-video).
 
 The Structured Text function block has not yet been compiled in CODESYS. The Python simulation/dashboard are educational software models, not hardware-in-the-loop validation.
 

@@ -4,15 +4,16 @@ Screenshots and a demonstration video showing the Project 01 water tank level co
 
 ## Contents
 
-_To be added._
+- [`tank-level-control/screenshots/`](tank-level-control/screenshots/): four dashboard screenshots with captions.
+- [`tank-level-control/demonstration-video/`](tank-level-control/demonstration-video/): demonstration video of the dashboard.
 
 ## File naming
 
 Use lowercase names with hyphens and no spaces, and a number prefix so files sort in order:
 
 - `01-dashboard-overview.png`
-- `02-auto-fill-cycle.png`
-- `demo-video.mp4`
+- `03-level-trend-fill-drain-cycle.png`
+- `tank-level-control-demo.mp4`
 
 ## What the evidence shows
 
