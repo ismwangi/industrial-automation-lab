@@ -28,6 +28,3 @@ The process level trend over the first 50 simulated seconds. The level starts ne
 
 The alarm panel reports no active alarms. The expanded controller diagnostics show a level signal of 13.88 mA, which is about 61.8% on the 4 to 20 mA scale, with signal valid True, run latch True, fill demand False, pump command False and common alarm False. The level is between the setpoints, so the controller issues no pump command.
 
-## Adding more screenshots
-
-Remove personal information, browser notifications, and unrelated desktop content before committing screenshots to this public repository.
