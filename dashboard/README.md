@@ -28,9 +28,9 @@ The dashboard calls the existing Python reference controller and advances the si
 
 ## Operator notes
 
-- Use **START** to latch the system into operation.
-- In **AUTO**, the controller starts filling at or below the low setpoint and stops at or above the high setpoint.
-- In **MANUAL**, use the manual fill request to command filling.
-- **STOP** drops the stop-circuit healthy signal and removes the run latch.
+- Use **START SYTEM** to latch the system into operation.
+- In **AUTOMATIC MODE**, the controller starts filling at or below the low setpoint and stops at or above the high setpoint.
+- In **MANUAL FILL REQUEST**, use the manual fill request to command filling.
+- **STOP SYSTEM** drops the stop-circuit healthy signal and removes the run latch.
 - The high-high trip is latched by the controller and can only be reset when the reset conditions in the controller logic are satisfied.
 - **Reset simulation** returns the process and controller to their initial state.
